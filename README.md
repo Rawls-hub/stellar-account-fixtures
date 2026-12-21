@@ -160,6 +160,8 @@ fixture = Path("stellar-account-fixtures/fixtures/multisig-custody/account.json"
 account = json.loads(fixture.read_text())
 ```
 
+To check a fixture's SHA-256 sidecar digest before using it, see [Verify a Fixture Digest](docs/consumers/verify-digest.md).
+
 Consumers can pin fixtures by content instead of repository commit using `tools/manifest.py`.
 The tool prints one JSON line per fixture with its `id`, `account_id`, `network`, `ledger`, and `sha256`,
 plus `kind` and `manifest_version`, the version of the record shape (currently `1`), so a consumer can
