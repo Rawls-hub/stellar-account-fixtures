@@ -160,6 +160,12 @@ fixture = Path("stellar-account-fixtures/fixtures/multisig-custody/account.json"
 account = json.loads(fixture.read_text())
 ```
 
+To load every fixture directory in alphabetical order and parse both files together, run [examples/load_every_fixture.py](examples/load_every_fixture.py):
+
+```bash
+python3 examples/load_every_fixture.py
+```
+
 Consumers can pin fixtures by content instead of repository commit using `tools/manifest.py`.
 The tool prints one JSON line per fixture with its `id`, `account_id`, `network`, `ledger`, and `sha256`,
 plus `kind` and `manifest_version`, the version of the record shape (currently `1`), so a consumer can
