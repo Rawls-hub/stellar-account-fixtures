@@ -75,6 +75,9 @@ SHA-256 of the bytes next to it. `validate.py` recomputes all of that and fails 
 sidecar no longer describes its capture, or if a `shape` label is not visible in the
 bytes.
 
+See [Why this corpus carries no expectations or rule ids](docs/consumers/no-expectations.md)
+for the separation between objective chain data and security evaluation.
+
 ```
 $ python3 validate.py --report
 fixtures/asset-heavy-exchange: has_home_domain, many_balances, master_is_signer, no_data, no_inflation, not_sponsored, single_signer, sponsoring, thresholds_zero
